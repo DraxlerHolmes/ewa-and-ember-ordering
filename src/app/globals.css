@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fff6e9;
+  --foreground: #16241c;
+  --card: #fffdf8;
+  --card-foreground: #16241c;
+  --primary: #1f5135;
+  --primary-foreground: #fff6e9;
+  --accent: #e8732a;
+  --accent-foreground: #ffffff;
+  --muted: #f5e9d6;
+  --muted-foreground: #4c5d52;
+  --border: #e2d1b7;
+  --ring: #e8732a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  --color-brand-green: #1f5135;
+  --color-brand-green-dark: #153924;
+  --color-brand-orange: #e8732a;
+  --color-brand-orange-dark: #c95a16;
+  --color-brand-cream: #fff6e9;
+  --color-brand-cream-light: #fffdf8;
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff6e9;
+  color: #16241c;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #e8732a;
+  color: #ffffff;
+}
+
+/* Subtle ledger dot-grid texture for kitchen pass surfaces */
+.bg-kitchen-ledger {
+  background-color: #fff6e9;
+  background-image: radial-gradient(rgba(31, 81, 53, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
